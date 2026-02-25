@@ -16,3 +16,12 @@ Other components
 * BeagleBone Black
 * Lithium Ion Battery - 3.7V 10050mAh (10 Ah) 
 * 5V Step-Up Voltage Regulator U3V70F5. [Pololu](https://www.pololu.com/product/2891)
+
+
+| BBB Pin | Module Pin(s) | Description |
+|---|---|---|
+| | |
+| | |
+| | |
+| | |
+| | |
