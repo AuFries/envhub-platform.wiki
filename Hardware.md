@@ -10,3 +10,9 @@
 | INA219 High Side DC Current Sensor Breakout | VIN+, VIN-, SCL, SDA, VCC (3v3 or 5V), GND| [Adafruit](https://www.adafruit.com/product/904) | hwmon/ina2xx | [Kernel](https://github.com/torvalds/linux/blob/master/drivers/hwmon/ina2xx.c) |
 | Adafruit SCD-30 - NDIR True CO2 Temperature and Humidity Sensor | SCL, SDA, RDY, Vin (3v3 or 5V), GND | [Adafruit](https://www.adafruit.com/product/4867) | iio/chemical | [Kernel](https://github.com/torvalds/linux/tree/master/drivers/iio/chemical) |
 | 2.8" TFT LCD with Resistive Touchscreen Breakout Board w/MicroSD Socket | DIN, DOUT, CLK, SEL, D/C, Vin (3v3 or 5V), GND | [Adafruit](https://www.adafruit.com/product/1770) | Adafruit userspace | [GitHub](https://github.com/adafruit/Adafruit_ILI9341) |
+| DS3231 AT24C32 Real Time Clock Timer Module | 32K, SQW, SCL, SDA, VCC, GND | [Parallax](https://www.parallax.com/package/ds3231-datasheet/) | rtc/rtc-ds1307 | [Kernel](https://github.com/torvalds/linux/tree/master/drivers/rtc) |
+
+Other components
+* BeagleBone Black
+* Lithium Ion Battery - 3.7V 10050mAh (10 Ah) 
+* 5V Step-Up Voltage Regulator U3V70F5. [Pololu](https://www.pololu.com/product/2891)
