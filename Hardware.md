@@ -25,3 +25,5 @@ Other components
 | | |
 | | |
 | | |
+
+[Full BBB pinout](https://docs.beagleboard.org/boards/beaglebone/black/ch07.html)
