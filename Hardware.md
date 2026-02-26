@@ -27,3 +27,5 @@ Other components
 | | |
 
 [Full BBB pinout](https://docs.beagleboard.org/boards/beaglebone/black/ch07.html)
+
+<img width="550" height="400" alt="image" src="https://github.com/user-attachments/assets/38457a17-a4aa-4355-b2ca-0fcfd05c0c78" />
