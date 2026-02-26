@@ -18,13 +18,13 @@ Other components
 * 5V Step-Up Voltage Regulator U3V70F5. [Pololu](https://www.pololu.com/product/2891)
 
 
-| BBB Pin | Module Pin(s) | Description |
-|---|---|---|
-| | |
-| | |
-| | |
-| | |
-| | |
+| BBB Pin | BBB Pin Name | Module Pin(s) | Description |
+|---|---|---|---|
+| 18 | I2C2_SCL | |
+| 19 | I2C2_SDA | |
+| | | |
+| | | |
+| | | |
 
 [Full BBB pinout](https://docs.beagleboard.org/boards/beaglebone/black/ch07.html)
 
