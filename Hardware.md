@@ -9,7 +9,7 @@
 | BMP580 | Adafruit BMP580 I2C or SPI Temperature and Pressure Sensor | I2C | 3Vo, SCL, SDA, INT, Vin (3v3 or 5V), GND | [Adafruit](https://www.adafruit.com/product/6411) | iio/pressure | [Kernel](https://github.com/torvalds/linux/tree/master/drivers/iio/pressure) | ~0.001 |
 | INA219 | INA219 High Side DC Current Sensor Breakout | I2C | VIN+, VIN-, SCL, SDA, VCC (3v3 or 5V), GND| [Adafruit](https://www.adafruit.com/product/904) | hwmon/ina2xx | [Kernel](https://github.com/torvalds/linux/blob/master/drivers/hwmon/ina2xx.c) | ~1 |
 | SCD30 | Adafruit SCD-30 - NDIR True CO2 Temperature and Humidity Sensor | I2C | SCL, SDA, RDY, Vin (3v3 or 5V), GND | [Adafruit](https://www.adafruit.com/product/4867) | iio/chemical | [Kernel](https://github.com/torvalds/linux/tree/master/drivers/iio/chemical) | 19 |
-| ILI9341 | 2.8" TFT LCD with Resistive Touchscreen Breakout Board w/MicroSD Socket | SPI | DIN, DOUT, CLK, SEL, D/C, Vin (3v3 or 5V), GND | [Adafruit](https://www.adafruit.com/product/1770) | Adafruit userspace | [GitHub](https://github.com/adafruit/Adafruit_ILI9341) | ~100 |
+| ILI9341 | 2.8" TFT LCD with Resistive Touchscreen Breakout Board w/MicroSD Socket | SPI | DIN, DOUT, CLK, SEL, D/C, Vin (3v3 or 5V), GND | [Adafruit](https://www.adafruit.com/product/1770) | gpu/drm/tiny | [Kernel](https://github.com/torvalds/linux/blob/master/drivers/gpu/drm/tiny/ili9341.c) | ~100 |
 | DS3231 | DS3231 AT24C32 Real Time Clock Timer Module | I2C | 32K, SQW, SCL, SDA, VCC, GND | [Parallax](https://www.parallax.com/package/ds3231-datasheet/) | rtc/rtc-ds1307 | [Kernel](https://github.com/torvalds/linux/tree/master/drivers/rtc) | 0.1-0.3 |
 
 Other components
