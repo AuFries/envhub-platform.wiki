@@ -18,12 +18,12 @@ Other components
 * 5V Step-Up Voltage Regulator U3V70F5. [Pololu](https://www.pololu.com/product/2891)
 
 
-| BBB Pin | BBB Pin Name | Module Pin(s) | Description |
+| BBB Pin | BBB Pin Name | Chips Using | Description |
 |---|---|---|---|
-| 18 | I2C2_SCL | |
-| 19 | I2C2_SDA | |
-| | | |
-| | | |
-| | | |
+| 18 | I2C2_SCL | BQ27441, STHS34PF80, SGP30, BMP580, INA219, SCD30, DS3231| I2C Serial Clock Line |
+| 19 | I2C2_SDA | BQ27441, STHS34PF80, SGP30, BMP580, INA219, SCD30, DS3231| I2C Serial Data Line |
+| | | | |
+| | | | |
+| | | | |
 
 [Full BBB pinout](https://docs.beagleboard.org/boards/beaglebone/black/ch07.html)
