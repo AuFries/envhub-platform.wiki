@@ -20,10 +20,10 @@ Other components
 
 | BBB Pin | BBB Pin Name | Driver Using | Description |
 |---|---|---|---|
-| 17 | SPI0_CS0| ILI9341 | SPI Chip Select |
-| 18 | SPI0_D1 | ILI9341 | SPI MOSI (Controller -> Display) |
 | 19 | I2C2_SCL | BQ27441, STHS34PF80, SGP30, BMP580, INA219, SCD30, DS3231| I2C Serial Clock Line |
 | 20 | I2C2_SDA | BQ27441, STHS34PF80, SGP30, BMP580, INA219, SCD30, DS3231| I2C Serial Data Line |
+| 17 | SPI0_CS0| ILI9341 | SPI Chip Select |
+| 18 | SPI0_D1 | ILI9341 | SPI MOSI (Controller -> Display) |
 | 22 | SPI0_SCLK | ILI9341 | SPI Clock |
 
 [Full BBB pinout](https://docs.beagleboard.org/boards/beaglebone/black/ch07.html)
