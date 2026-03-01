@@ -20,6 +20,8 @@ Other components
 
 | BBB Pin | BBB Pin Name | Driver Using | Description |
 |---|---|---|---|
+| P9_1 | GND | All | Ground |
+| P9_3 | 3V3 | All | 3.3V Output|
 | P9_19 | I2C2_SCL | BQ27441, STHS34PF80, SGP30, BMP580, INA219, SCD30, DS3231| I2C Serial Clock Line |
 | P9_20 | I2C2_SDA | BQ27441, STHS34PF80, SGP30, BMP580, INA219, SCD30, DS3231| I2C Serial Data Line |
 | P9_17 | SPI0_CS0| ILI9341 | SPI Chip Select |
