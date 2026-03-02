@@ -1,5 +1,5 @@
 # Overview
-<img width="553" height="502" alt="Embedded_Linux_Monitoring_Hub" src="https://github.com/user-attachments/assets/7c5a1832-2727-4b30-b10a-188a47a27f17" />
+<img width="585" height="552" alt="Embedded_Linux_Monitoring_Hub(2)" src="https://github.com/user-attachments/assets/60f32585-c1d3-4414-b327-48adb6ae19f1" />
 
 This project is a battery-powered environmental monitoring hub running Linux deployed via Buildroot.
 
