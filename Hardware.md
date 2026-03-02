@@ -34,5 +34,7 @@ Other components
 | P8_16 | GPIO1_14 | BQ27441 | ~CE (Charge Enable) | 
 | P8_7 | TIMER4 | SN74LVC1G14 | PUSH (Pull-up with low indicating a button press) |
 | P8_8 | TIMER7 | SN74LVC1G14 | OFF (drive high to turn output off) |  
+| | | STHS34PF80 | INT |
+| | | BMP580 | INT | 
 
 [Full BBB pinout](https://docs.beagleboard.org/boards/beaglebone/black/ch07.html)
