@@ -30,5 +30,6 @@ Other components
 | P9_14 | EHRPWM1A | ILI9341 | Backlight PWM |
 | P8_11 | GPIO1_13 | ILI9341 | Reset |
 | P8_12 | GPIO1_12 | ILI9341 | D/C |
+| P8_15 | GPIO1_15 | BQ27441 | GPOUT interrupt pin |
 
 [Full BBB pinout](https://docs.beagleboard.org/boards/beaglebone/black/ch07.html)
