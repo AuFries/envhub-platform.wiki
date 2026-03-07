@@ -14,3 +14,4 @@ Location: `/sys/class/hwmon/hwmonx`
 VIN+ ≈ in1_input + in0_input \
 VIN- ≈ in1_input
 
+## Devicetree Modifications
