@@ -1,4 +1,21 @@
+## BQ27441
+For battery configs, mainline marks BQ27441 DM support as unsupported/not yet tested. For this reason, an init script will be used to set configs at boot rather than in the device tree.
 
+A utility script `bq27441-init` located in `usr/sbin` can be ran to configure the battery settings that the system uses. The current selected battery exceeds the operating range of the chip, so the closest in-range are chosen:
+| Attribute | Value |
+|---|---|
+| Design Capacity | 8000 mAh |
+| Design Energy | 29600 mWh |
+| Terminate Voltage | 3000 mV |
+| Taper current | 100 mA, giving Taper Rate = 800 |
+
+Interactive location: `/sys/class/power_supply/bq27441-0`
+| File | Purpose |
+|---|---|
+| capacity | charging state like Charging, Discharging, Full, Not charging |
+| status | battery percent |
+| voltage_now | battery voltage in microvolts |
+| current_now | battery current in microamps |
 
 ## INA219
 Interactive location: `/sys/class/hwmon/hwmonx`
