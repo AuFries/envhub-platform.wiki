@@ -16,9 +16,13 @@ VIN- ≈ in1_input
 
 ## SCD30
 Interactive location: `/sys/bus/iio/devices/iio:devicex`
-
-
-
+| File | Purpose |
+|---|---|
+| in_concentration_co2_raw | Unscaled CO2 reading |
+| in_temp_input| Temperature |
+| in_humidityrelative_input| Relative humidity |
+| sampling_frequency | Currently configured sampling frequency |
+| sampling_frequency_available | Selectable sampling frequencies |
 
 ### Kernel Patch
 The upstream SCD30 IIO driver required local fixes/workarounds for probe-time initialization and appears to expose incorrect CO2 scaling. Temperature offset write path also appears to contain a command-selection bug.
