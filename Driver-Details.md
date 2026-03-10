@@ -48,6 +48,13 @@ The upstream SCD30 IIO driver required local fixes/workarounds for probe-time in
 
 # BMP580
 Interactive location: `/sys/bus/iio/devices/iio:devicex`
+| File | Purpose |
+|---|---|
+| in_pressure_input | Pressure reading in kilopascals (kPa) |
+| in_temp_input | Temperature reading in millidegrees Celsius |
+| sampling_frequency | Configured sampling frequency |
+| in_pressure_oversampling_ratio | Tuning noise vs speed/power |
+| filter_low_pass_3db_frequency | Built-in filtering to smooth noisy data |
 
 # SGP30
 Interactive location: `/sys/bus/iio/devices/iio:devicex`
