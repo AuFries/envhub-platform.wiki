@@ -14,4 +14,9 @@ Location: `/sys/class/hwmon/hwmonx`
 VIN+ ≈ in1_input + in0_input \
 VIN- ≈ in1_input
 
+## SCD30
+The upstream SCD30 IIO driver required local fixes/workarounds for probe-time initialization and appears to expose incorrect CO2 scaling. Temperature offset write path also appears to contain a command-selection bug.
+
+
+
 ## Devicetree Modifications
