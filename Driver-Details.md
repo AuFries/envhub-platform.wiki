@@ -12,8 +12,8 @@ A utility script `bq27441-init` located in `usr/sbin` can be ran to configure th
 Interactive location: `/sys/class/power_supply/bq27441-0`
 | File | Purpose |
 |---|---|
-| capacity | charging state like Charging, Discharging, Full, Not charging |
-| status | battery percent |
+| status | charging state like Charging, Discharging, Full, Not charging |
+| capacity | battery percent |
 | voltage_now | battery voltage in microvolts |
 | current_now | battery current in microamps |
 
