@@ -55,3 +55,6 @@ No shared material from prior assignments beyond a similar buildroot project arc
 [envhub-platform](https://github.com/AuFries/envhub-platform) is this repo and contains buildroot, board-integration, kernel config/DT, and packaging.
 
 [envhub-app](https://github.com/AuFries/envhub-app) contains the userspace application for UI, sensor reading, logging, etc
+
+# Project Schedule
+This project is completed solo. [Project sprint page](https://github.com/users/AuFries/projects/1/)
