@@ -56,7 +56,7 @@ No shared material from prior assignments beyond a similar buildroot project arc
 
 [envhub-app](https://github.com/AuFries/envhub-app) contains the userspace application for UI, sensor reading, logging, etc
 
-# Project Schedule
+# Project Planning
 This project is completed solo. \
 The [project sprint page](https://github.com/users/AuFries/projects/1/) is most relevant for how the project was actually completed. \
 The [schedule page](https://github.com/AuFries/envhub-platform/wiki/Schedule) reflects the goals for which each sprint was planned.
