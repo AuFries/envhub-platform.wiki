@@ -28,9 +28,9 @@ Buildroot using Linux v6.18.1
 * Adafruit and Sparkfun modules soldered onto a perfboard
 
 # Open Source Projects Used
-* Buildroot
-* U-Boot
-* Linux Kernel
+* [Buildroot](https://github.com/buildroot/buildroot)
+* [U-Boot](https://github.com/u-boot/u-boot)
+* [Linux Kernel](https://github.com/torvalds/linux)
 * [Platform-independent driver for sths34pf80](https://github.com/STMicroelectronics/sths34pf80-pid)
 
 # Previously Discussed Content
