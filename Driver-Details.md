@@ -46,7 +46,7 @@ The upstream SCD30 IIO driver required local fixes/workarounds for probe-time in
 
 ****The writes within the probe that initiate a reset, setting of interval, and starting of measurement were commented out such that the device can properly register.****
 
-# BMP580
+## BMP580
 Interactive location: `/sys/bus/iio/devices/iio:devicex`
 | File | Purpose |
 |---|---|
@@ -56,7 +56,7 @@ Interactive location: `/sys/bus/iio/devices/iio:devicex`
 | in_pressure_oversampling_ratio | Tuning noise vs speed/power |
 | filter_low_pass_3db_frequency | Built-in filtering to smooth noisy data |
 
-# SGP30
+## SGP30
 Interactive location: `/sys/bus/iio/devices/iio:devicex`
 | File | Purpose |
 |---|---|
