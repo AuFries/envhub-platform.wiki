@@ -58,6 +58,9 @@ Interactive location: `/sys/bus/iio/devices/iio:devicex`
 
 # SGP30
 Interactive location: `/sys/bus/iio/devices/iio:devicex`
-
+| File | Purpose |
+|---|---|
+| in_concentration_co2_input | Equivalent CO2 in ppm |
+| in_concentration_voc_input | Total Volatile Organic Compounds (TVOC) in ppb |
 
 ## Devicetree Modifications
